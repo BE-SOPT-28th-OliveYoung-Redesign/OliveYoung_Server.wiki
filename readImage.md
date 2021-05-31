@@ -1,4 +1,4 @@
-## [GET] 이미지 전달
+## [GET] 홈 데이터 전달
 
 | 메소드 | 경로    | 짧은 설명               |
 | ------ | ------- | ----------------------- |
@@ -27,38 +27,38 @@ Content-Type: application/json
         "ranking" : [
             {
                 "rank": 1,
-                "brand": "에뛰드",
-                "item_name": "픽싱틴트",
-                "profile_img": "Input_Image_Url",
-                "review": "~~"
+                "brandLabel": "에뛰드",
+                "listLabel": "픽싱틴트",
+                "mainImageView": "Input_Image_Url",
+                "reviewLabel": "~~"
             },
             {
                 "rank": 2,
-                "brand": "롬앤",
-                "item_name": "배러댄팔레트",
-                "profile_img": "Input_Image_Url",
-                "review": "~~"
+                "brandLabel": "롬앤",
+                "listLabel": "배러댄팔레트",
+                "mainImageView": "Input_Image_Url",
+                "reviewLabel": "~~"
             },
             {
                 "rank": 3,
-                "brand": "코스노리",
-                "item_name": "롱액티브세럼",
-                "profile_img": "Input_Image_Url",
-                "review": "~~"
+                "brandLabel": "코스노리",
+                "listLabel": "롱액티브세럼",
+                "mainImageView": "Input_Image_Url",
+                "reviewLabel": "~~"
             },            
             {
                 "rank": 4,
-                "brand": "페리페라",
-                "item_name": "올테이크팔레트",
-                "profile_img": "Input_Image_Url",
-                "review": "~~"
+                "brandLabel": "페리페라",
+                "listLabel": "올테이크팔레트",
+                "mainImageView": "Input_Image_Url",
+                "reviewLabel": "~~"
             },           
             {
                 "rank": 5,
-                "brand": "니들리",
-                "item_name": "데일리 토너 패드",
-                "profile_img": "Input_Image_Url",
-                "review": "~~"
+                "brandLabel": "니들리",
+                "listLabel": "데일리 토너 패드",
+                "mainImageView": "Input_Image_Url",
+                "reviewLabel": "~~"
             }            
         ]
 }

@@ -24,7 +24,7 @@ Content-Type: application/json
     "success": true,
     "message": "ranking image success",
     "data": {
-        "ranking" : [
+        "product" : [
             {
                 "rank": 1,
                 "brandLabel": "에뛰드",
